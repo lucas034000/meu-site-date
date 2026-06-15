@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date Fácil</title>
+
+<style>
+body{
+font-family:Arial;
+background:#ff4d6d;
+padding:20px;
+}
+
+.container{
+background:white;
+padding:20px;
+border-radius:15px;
+max-width:400px;
+margin:auto;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:8px 0;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#ff4d6d;
+color:white;
+border:none;
+border-radius:8px;
+}
+
+#resultado{
+margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h2>Cadastro</h2>
+
+<input id="nome" placeholder="Seu nome">
+
+<input id="gata" placeholder="Nome da sua gata">
+
+<input id="horario" type="time">
+
+<input id="data" type="date">
+
+<input id="comida" placeholder="Comida preferida">
+
+<button onclick="enviar()">Enviar</button>
+
+<div id="resultado"></div>
+</div>
+
+<script>
+function enviar(){
+let nome = document.getElementById("nome").value;
+let gata = document.getElementById("gata").value;
+let horario = document.getElementById("horario").value;
+let data = document.getElementById("data").value;
+let comida = document.getElementById("comida").value;
+
+document.getElementById("resultado").innerHTML =
+`
+<h3>Perfil</h3>
+<p><b>Nome:</b> ${nome}</p>
+<p><b>Gata:</b> ${gata}</p>
+<p><b>Horário:</b> ${horario}</p>
+<p><b>Data:</b> ${data}</p>
+<p><b>Comida preferida:</b> ${comida}</p>
+`;
+}
+</script>
+
+</body>
+</html>
